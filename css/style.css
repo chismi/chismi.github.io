@@ -401,6 +401,8 @@ p, .centerAlign, .centerAlignBold {
   overflow: scroll;
   position: relative;
   -webkit-overflow-scrolling: touch;
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+   scrollbar-width: none; 
 }
 
 .scroll_container::-webkit-scrollbar {
