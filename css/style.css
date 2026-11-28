@@ -22,6 +22,7 @@ time, mark, audio, video {
 
 html {
   line-height: 1;
+  overflow: -moz-scrollbars-none;}
 }
 
 ol, ul {
@@ -407,7 +408,6 @@ p, .centerAlign, .centerAlignBold {
 
 .scroll_container::-webkit-scrollbar {
   display: none;
-  scrollbar-width: none;
   width: 0;  /* Remove scrollbar space */
   background: transparent;
 }
