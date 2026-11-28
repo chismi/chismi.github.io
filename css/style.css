@@ -277,7 +277,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p10_landing {
-  background: url("../images/4732osage/lndImgBW.png") no-repeat center center, url("../images/127garage/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/4732osage/lndImgBW.png") no-repeat center center, url("../images/4732osage/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p10_landing:hover {
