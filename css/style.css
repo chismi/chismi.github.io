@@ -277,11 +277,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p10_landing {
-  background: url("../images/127garage/lndImgBW.png") no-repeat center center, url("../images/127garage/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/4732osage/lndImgBW.png") no-repeat center center, url("../images/127garage/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p10_landing:hover {
-  background: url("../images/127garage/lndImgCL.png") no-repeat center center;
+  background: url("../images/4732osage/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -747,7 +747,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p10Im1 {
-  background: url("../images/127garage/Im1.png") no-repeat center center;
+  background: url("../images/4732osage/Im1.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -755,7 +755,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p10Im2 {
-  background: url("../images/127garage/Im2.png") no-repeat center center;
+  background: url("../images/4732osage/Im2.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -763,7 +763,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p10Im3 {
-  background: url("../images/127garage/Im3.png") no-repeat center center;
+  background: url("../images/4732osage/Im3.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -771,7 +771,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p10Im4 {
-  background: url("../images/127garage/Im4.png") no-repeat center center;
+  background: url("../images/4732osage/Im4.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
