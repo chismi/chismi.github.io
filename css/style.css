@@ -407,6 +407,8 @@ p, .centerAlign, .centerAlignBold {
 
 .scroll_container::-webkit-scrollbar {
   display: none;
+  width: 0;  /* Remove scrollbar space */
+  background: transparent;
 }
 
 .step_forward {
