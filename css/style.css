@@ -206,7 +206,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p2_landing {
-  background: url("../images/mchpherson/lndImgBW.png") no-repeat center center, url("../images/mcpherson/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/mcpherson/lndImgBW.png") no-repeat center center, url("../images/mcpherson/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p2_landing:hover {
