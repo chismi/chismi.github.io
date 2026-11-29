@@ -206,11 +206,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p2_landing {
-  background: url("../images/schuylkillwaterpark/lndImgBW.png") no-repeat center center, url("../images/schuylkillwaterpark/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/mchpherson/lndImgBW.png") no-repeat center center, url("../images/mcpherson/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p2_landing:hover {
-  background: url("../images/schuylkillwaterpark/lndImgCL.png") no-repeat center center;
+  background: url("../images/mcpherson/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -287,11 +287,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p11_landing {
-  background: url("../images/sitedrawingsinternational/lndImgBW.png") no-repeat center center, url("../images/sitedrawingsinternational/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/schuylkillwaterpark/lndImgBW.png") no-repeat center center, url("../images/schuylkillwaterpark/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p11_landing:hover {
-  background: url("../images/sitedrawingsinternational/lndImgCL.png") no-repeat center center;
+  background: url("../images/schuylkillwaterpark/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -488,7 +488,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p2Im1 {
-  background: url("../images/schuylkillwaterpark/Im1.png") no-repeat center center;
+  background: url("../images/mcpherson/Im1.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -496,7 +496,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p2Im2 {
-  background: url("../images/schuylkillwaterpark/Im2.png") no-repeat center center;
+  background: url("../images/mcpherson/Im2.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -504,7 +504,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p2Im3 {
-  background: url("../images/schuylkillwaterpark/Im3.png") no-repeat center center;
+  background: url("../images/mcpherson/Im3.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -512,7 +512,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p2Im4 {
-  background: url("../images/schuylkillwaterpark/Im4.png") no-repeat center center;
+  background: url("../images/mcpherson/Im4.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -785,7 +785,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p11Im1 {
-  background: url("../images/sitedrawingsinternational/Im1.png") no-repeat center center;
+  background: url("../images/schuylkillwaterpark/Im1.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -793,7 +793,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p11Im2 {
-  background: url("../images/sitedrawingsinternational/Im2.png") no-repeat center center;
+  background: url("../images/schuylkillwaterpark/Im2.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -801,7 +801,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p11Im3 {
-  background: url("../images/sitedrawingsinternational/Im3.png") no-repeat center center;
+  background: url("../images/schuylkillwaterpark/Im3.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -809,7 +809,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p11Im4 {
-  background: url("../images/sitedrawingsinternational/Im4.png") no-repeat center center;
+  background: url("../images/schuylkillwaterpark/Im4.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
