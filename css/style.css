@@ -215,11 +215,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p3_landing {
-  background: url("../images/pavilion/lndImgBW.png") no-repeat center center, url("../images/pavilion/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/chesterkitchen/lndImgBW.png") no-repeat center center, url("../images/chesterkitchen/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p3_landing:hover {
-  background: url("../images/pavilion/lndImgCL.png") no-repeat center center;
+  background: url("../images/chesterkitchen/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -323,11 +323,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p15_landing {
-  background: url("../images/summerstudio/lndImgBW.png") no-repeat center center, url("../images/summerstudio/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/pavilion/lndImgBW.png") no-repeat center center, url("../images/pavilion/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p15_landing:hover {
-  background: url("../images/summerstudio/lndImgCL.png") no-repeat center center;
+  background: url("../images/pavilion/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -521,7 +521,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p3Im1 {
-  background: url("../images/pavilion/Im1.png") no-repeat center center;
+  background: url("../images/chesterkitchen/Im1.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -529,7 +529,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p3Im2 {
-  background: url("../images/pavilion/Im2.png") no-repeat center center;
+  background: url("../images/chesterkitchen/Im2.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -537,7 +537,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p3Im3 {
-  background: url("../images/pavilion/Im3.png") no-repeat center center;
+  background: url("../images/chesterkitchen/Im3.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -545,7 +545,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p3Im4 {
-  background: url("../images/pavilion/Im4.png") no-repeat center center;
+  background: url("../images/chesterkitchen/Im4.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -917,7 +917,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p15Im1 {
-  background: url("../images/summerstudio/Im1.png") no-repeat center center;
+  background: url("../images/pavilion/Im1.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -925,7 +925,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p15Im2 {
-  background: url("../images/summerstudio/Im2.png") no-repeat center center;
+  background: url("../images/pavilion/Im2.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -933,7 +933,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p15Im3 {
-  background: url("../images/summerstudio/Im3.png") no-repeat center center;
+  background: url("../images/pavilion/Im3.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -941,7 +941,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p15Im4 {
-  background: url("../images/summerstudio/Im4.png") no-repeat center center;
+  background: url("../images/pavilion/Im4.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
