@@ -224,11 +224,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p4_landing {
-  background: url("../images/dockstreet/lndImgBW.png") no-repeat center center, url("../images/dockstreet/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/inductotherm/lndImgBW.png") no-repeat center center, url("../images/inductotherm/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p4_landing:hover {
-  background: url("../images/dockstreet/lndImgCL.png") no-repeat center center;
+  background: url("../images/inductotherm/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -554,7 +554,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p4Im1 {
-  background: url("../images/dockstreet/Im1.png") no-repeat center center;
+  background: url("../images/inductotherm/Im1.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -562,7 +562,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p4Im2 {
-  background: url("../images/dockstreet/Im2.png") no-repeat center center;
+  background: url("../images/inductotherm/Im2.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -570,7 +570,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p4Im3 {
-  background: url("../images/dockstreet/Im3.png") no-repeat center center;
+  background: url("../images/inductotherm/Im3.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
@@ -578,7 +578,7 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p4Im4 {
-  background: url("../images/dockstreet/Im4.png") no-repeat center center;
+  background: url("../images/inductotherm/Im4.png") no-repeat center center;
   background-size: contain;
   width: 75vw;
   height: 55vw;
