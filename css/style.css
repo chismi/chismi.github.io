@@ -233,11 +233,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p5_landing {
-  background: url("../images/ops/lndImgBW.png") no-repeat center center, url("../images/ops/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/cyprus/lndImgBW.png") no-repeat center center, url("../images/cyprus/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p5_landing:hover {
-  background: url("../images/ops/lndImgCL.png") no-repeat center center;
+  background: url("../images/cyprus/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
@@ -305,11 +305,11 @@ p, .centerAlign, .centerAlignBold {
 }
 
 .p13_landing {
-  background: url("../images/scenephotography/lndImgBW.png") no-repeat center center, url("../images/scenephotography/lndImgCL.png") no-repeat -9999px -9999px;
+  background: url("../images/ops/lndImgBW.png") no-repeat center center, url("../images/ops/lndImgCL.png") no-repeat -9999px -9999px;
   background-size: contain;
 }
 .p13_landing:hover {
-  background: url("../images/scenephotography/lndImgCL.png") no-repeat center center;
+  background: url("../images/ops/lndImgCL.png") no-repeat center center;
   background-size: contain;
 }
 
